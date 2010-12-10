@@ -1,0 +1,21 @@
+
+1. Create a new checker subclass in src/praktomat/checker/tests. An annotated skeleton of such an checker can be found in documentation/ExampleChecker.py.
+
+2. Add the name of the new checker class to the <code>__all__</code> list of src/praktomat/checker/tests/__init__.py. (Otherwise bin/praktomat would not find it.)
+
+3. Create a new migration for the database by running: (Documatation for migrations can be found here: [[http://south.aeracode.org/]])
+```console
+	./bin/praktomat schemamigration checker --auto
+	+ Added model checker.ExampleChecker
+	Created 0004_auto__add_examplechecker.py. You can now apply this migration with: ./manage.py migrate checker
+```
+
+4. Update the database by running:
+```console
+	./bin/praktomat migrate checker
+	Running migrations for checker:
+	- Migrating forwards to 0004_auto__add_examplechecker.
+	> checker:0004_auto__add_examplechecker
+	- Loading initial data for checker.
+	No fixtures found.
+```

@@ -1,5 +1,5 @@
-[[http://img9.imageshack.us/img9/8046/graphzs.jpg]]
-[[view full size|http://img9.imageshack.us/img9/8046/graphzs.jpg]]
+[[https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph.gif]]
+[[view full size|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph.gif]]
 
 checkers are obmitted
 

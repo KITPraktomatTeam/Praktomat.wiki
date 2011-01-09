@@ -1,3 +1,5 @@
+These are the images from /Documentation/model_graph .
+
 ## Overview
 [[https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/overview.gif]]
 [[gif|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/overview.gif]] [[svg|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/overview.svg]]
@@ -26,7 +28,7 @@ checkers are obmitted
 [[https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/checker.gif]]
 [[gif|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/checker.gif]] [[svg|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/checker.svg]]
 
-
+## Update Images
 Refresh Images with:
 	./bin/praktomat update_model_graph
  Requires instalation of graphviz and pygraphviz.

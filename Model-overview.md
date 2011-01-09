@@ -15,8 +15,8 @@ checkers are obmitted
 [[gif|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/solutions.gif]] [[svg|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/solutions.svg]]
 
 ## Attestations
-[[https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/attestations.gif]]
-[[gif|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/attestations.gif]] [[svg|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/attestations.svg]]
+[[https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/attestation.gif]]
+[[gif|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/attestation.gif]] [[svg|https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/attestation.svg]]
 
 ## Accounts
 [[https://github.com/danielkleinert/Praktomat/raw/master/documentation/model_graph/accounts.gif]]

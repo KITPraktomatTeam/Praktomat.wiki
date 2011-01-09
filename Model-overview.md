@@ -1,4 +1,6 @@
+
 [[http://img9.imageshack.us/img9/8046/graphzs.jpg]]
+[[view full size|http://img9.imageshack.us/img9/8046/graphzs.jpg]]
 
 checkers are obmitted
 

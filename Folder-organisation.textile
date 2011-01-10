@@ -1,4 +1,4 @@
-The directorystructure of the praktomat project. <font color="red">Red folders</font> are created automatically through buildout.
+The directorystructure of the praktomat project. <font color="red">Red folders</font> are created automatically through "buildout":http://www.buildout.org/.
 
 
 |<font color="red"> bin</font>| praktomat executable(a wraper for manage.py) and buildout|

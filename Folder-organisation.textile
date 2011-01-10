@@ -1,0 +1,52 @@
+The directorystructure of the praktomat project. <font color="red">Red folders</font> are created automatically through buildout.
+
+|<font color="red"> bin</font>| praktomat executable(a wraper for manage.py) and buildout|
+|<font color="red"> develop_eggs</font>||
+|documentation| development/deployment relevant files |
+|__model_graph| image representations of the data model |
+|<font color="red"> downloads</font>||
+|<font color="red"> eggs</font>| local installed librarys (see setup.py)|
+|examples| example data to configure a praktomat instance |
+|__PraktomatSupport| complete example database with uploaded and generated files for testing and debuging |
+|__Tasks| example tasks can be imported in the admin, solutions included |
+|__check style| configuration examples for the checkstyle checker |
+|media| static files of the webapp |
+|__frameworks| libaries like jQuery, highcharts and bespin |
+|__images||
+|__script| .js files|
+|__styles| .css files |
+|<font color="red"> parts</font>||
+|src||
+|__praktomat| actual source files. contains the apps which make up the praktomat |
+|____accounts| user management app|
+|______migrations| generated scripts to update or downgrate the database schema |
+|______templatetags| defines functions to be used in templates |
+|____attestation| review of solutions |
+|______migrations||
+|____checker| define routines to 'check' a submitted solution  |
+|______compiler| like in java_ or c++ compiler |
+|______migrations||
+|______scripts| shell scripts required by some checkers |
+|______tests| checker, which are not compiler |
+|____context_processors| like a middleware between view and template |
+|____pagechunks| static but configureable parts of the site |
+|______migrations||
+|______templatetags||
+|____solutions||
+|______migrations||
+|______templatetags||
+|____tasks||
+|______migrations||
+|____templates| html skeletons used from the views |
+|______admin| overrides django.contrib.admin templates |
+|________tasks||
+|__________task||
+|______attestation||
+|______forms| global form layout |
+|______registration||
+|______solutions||
+|______tasks||
+|____utilities||
+|______management||
+|________commands| comands useable with the praktomat executable |
+

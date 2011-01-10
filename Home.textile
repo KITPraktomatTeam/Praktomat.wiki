@@ -1,4 +1,5 @@
 Welcome to the Praktomat wiki!
 
 [[Model overview]]
+[[Folder organisation]]]
 [[Howto create a new checker]]

@@ -1,5 +1,6 @@
 The directorystructure of the praktomat project. <font color="red">Red folders</font> are created automatically through buildout.
 
+
 |<font color="red"> bin</font>| praktomat executable(a wraper for manage.py) and buildout|
 |<font color="red"> develop_eggs</font>||
 |documentation| development/deployment relevant files |
@@ -49,4 +50,9 @@ The directorystructure of the praktomat project. <font color="red">Red folders</
 |____utilities||
 |______management||
 |________commands| comands useable with the praktomat executable |
+|bootstrap.py| part of buildout |
+|buildout.cfg| configuration file for buildout |
+|LICENSE.txt||
+|README.md| readme in markdown syntax |
+|setup.py| defines libary dependencies for buildout |
 

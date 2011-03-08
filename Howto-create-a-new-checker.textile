@@ -1,5 +1,4 @@
-
-1. Create a new checker subclass in src/praktomat/checker/tests. An annotated skeleton of such an checker can be found in documentation/ExampleChecker.py.
+1. Create a new checker subclass in src/praktomat/checker/checker. An annotated skeleton of such an checker can be found in documentation/ExampleChecker.py.
 
 2. Add the name of the new checker class to the <code>__all__</code> list of src/praktomat/checker/tests/__init__.py. (Otherwise bin/praktomat would not find it.)
 

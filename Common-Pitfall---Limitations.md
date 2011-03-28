@@ -1,0 +1,1 @@
+* if you upload multiple files to configure a checker with the same name and the same checkertype in one task, an underscore and a number will be added to the files name. (eg. test.txt, test.txt, test.txt => test.txt, test_1.txt, test_2.txt)

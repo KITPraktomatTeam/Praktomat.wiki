@@ -4,3 +4,4 @@ Welcome to the Praktomat wiki!
 [[Folder organisation]]
 [[Howto create a new checker]]
 [[Common Pitfalls and Limitations]]
+[[All things GIT]]

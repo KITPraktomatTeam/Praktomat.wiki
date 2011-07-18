@@ -21,7 +21,7 @@ The directorystructure of the praktomat project. <font color="red">Red folders</
 |__accounts| user management app|
 |____migrations| generated scripts to update or downgrate the database schema |
 |____templatetags| defines functions to be used in templates |
-|____fixtures| groups and permissions (./bin/praktomat dumpdata auth.group auth.Permission --indent=4 > src/accounts/initial_data.json)|
+|____fixtures| groups and permissions (./bin/praktomat dumpdata auth.group --indent=4 --natural > src/accounts/initial_data.json)|
 |__attestation| review of solutions |
 |____migrations||
 |__checker| define routines to 'check' a submitted solution  |

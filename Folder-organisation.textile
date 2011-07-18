@@ -1,4 +1,4 @@
-The directorystructure of the praktomat project. <font color="red">Red folders</font> are created automatically through "buildout":http://www.buildout.org/.
+The directorystructure of the praktomat project. <font color="red">Red folders</font> are created automatically through "buildout":http://www.buildout.org/. (Copy bootstrap.py an buildout.cfg to an other directory an install from there to avoid mixing created an generated files. Be sure to adjust the develop path in buildout.cfg)
 
 
 |<font color="red"> bin</font>| praktomat executable(a wraper for manage.py) and buildout|
@@ -17,39 +17,40 @@ The directorystructure of the praktomat project. <font color="red">Red folders</
 |__script| .js files|
 |__styles| .css files |
 |<font color="red"> parts</font>||
-|src||
-|__praktomat| actual source files. contains the apps which make up the praktomat |
-|____accounts| user management app|
-|______migrations| generated scripts to update or downgrate the database schema |
-|______templatetags| defines functions to be used in templates |
-|____attestation| review of solutions |
-|______migrations||
-|____checker| define routines to 'check' a submitted solution  |
-|______compiler| like in java_ or c++ compiler |
-|______migrations||
-|______scripts| shell scripts required by some checkers |
-|______tests| checker, which are not compiler |
-|____context_processors| like a middleware between view and template |
-|____pagechunks| static but configureable parts of the site |
-|______migrations||
-|______templatetags||
-|____solutions||
-|______migrations||
-|______templatetags||
-|____tasks||
-|______migrations||
-|____templates| html skeletons used from the views |
-|______admin| overrides django.contrib.admin templates |
-|________tasks||
-|__________task||
-|______attestation||
-|______forms| global form layout |
-|______registration||
-|______solutions||
+|src| actual source files. contains the apps which make up the praktomat |
+|__accounts| user management app|
+|____migrations| generated scripts to update or downgrate the database schema |
+|____templatetags| defines functions to be used in templates |
+|____fixtures| groups and permissions (./bin/praktomat dumpdata auth.group auth.Permission --indent=4 > src/accounts/initial_data.json)|
+|__attestation| review of solutions |
+|____migrations||
+|__checker| define routines to 'check' a submitted solution  |
+|____compiler| like in java_ or c++ compiler |
+|____migrations||
+|____scripts| shell scripts required by some checkers |
+|____tests| checker, which are not compiler |
+|__context_processors| like a middleware between view and template |
+|__configuration| settings which can be set by the trainer in the admin |
+|____migrations||
+|____templatetags||
+|____fixtures| initial settings (./bin/praktomat dumpdatadumpdata configuration --indent=4 > src/configuration/fixtures/initial_data.json)|
+|__solutions||
+|____migrations||
+|____templatetags||
+|__tasks||
+|____migrations||
+|__templates| html skeletons used from the views |
+|____admin| overrides django.contrib.admin templates |
 |______tasks||
-|____utilities||
-|______management||
-|________commands| comands useable with the praktomat executable |
+|________task||
+|____attestation||
+|____forms| global form layout |
+|____registration||
+|____solutions||
+|____tasks||
+|__utilities||
+|____management||
+|______commands| comands useable with the praktomat executable |
 |bootstrap.py| part of buildout |
 |buildout.cfg| configuration file for buildout |
 |LICENSE.txt||

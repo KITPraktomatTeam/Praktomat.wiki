@@ -2,7 +2,17 @@
 
 2. Add the name of the new checker class to the <code>__all__</code> list of <code>src/praktomat/checker/checker/__init__.py</code>. (Otherwise bin/praktomat would not find it.)
 
-3. Create a new migration for the database by running: (Documatation for migrations can be found here: [[http://south.aeracode.org/]])
+3. Create a new migration for the database by running:
+* from Django 1.7 upwards migrations are built into the core of Django. (Documentation can be found here: [[https://docs.djangoproject.com/en/2.2/topics/migrations/]]) If you add <code>--name SOMENAME</code> as parameter to <code>makemigrations</code> you can define a semantic meaningfull name of migrationfile:
+
+```console
+	./Praktomat/src/manage-local.py makemigrations --noinput
+	+ Added model checker.ExampleChecker
+	Created 0004_auto__add_examplechecker.py. You can now apply this migration with: ./manage.py migrate checker
+```
+
+* If you are running a previous version, you use South. (That Documatation for migrations can be found here: [[http://south.aeracode.org/]])
+
 ```console
 	./bin/praktomat schemamigration checker --auto
 	+ Added model checker.ExampleChecker
